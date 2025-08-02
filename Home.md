@@ -1,7 +1,3 @@
-好的，我帮你直接写一整套 **MicroOS Wiki Markdown 文件**，包括首页、快速开始、API 文档、示例、设计原则和 FAQ，你只要把这些 `.md` 文件复制到 GitHub Wiki 里就行。
-
----
-
 ## 📂 **MicroOS Wiki 文件列表**
 
 * `Home.md`
